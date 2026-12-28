@@ -16,7 +16,7 @@ Bachelor of Science in Computer Science
 
 Western Governors University
 
-Expected Graduation: December, 2026
+Expected Graduation: June 2029
 
 🛠️ Technologies & Skills
 
@@ -34,7 +34,7 @@ Expected Graduation: December, 2026
 - Advanced Python Frameworks: Diving deeper into frameworks like Django or Flask for web development or data science libraries.
 - DevOps Practices: Understanding continuous integration/continuous deployment (CI/CD) pipelines and infrastructure as code.
 - Cybersecurity Fundamentals: Enhancing my understanding of secure coding practices and data protection.
-- Best practices in software engineering and system architecture.e
+- Best practices in software engineering and system architecture.
 
 📫 Connect With Me
 
